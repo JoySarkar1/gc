@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 170 76% 40%; /* Teal from logo */
+    --primary-foreground: 0 0% 100%; /* White text for contrast */
+
+    --secondary: 330 100% 65%; /* Pink from logo */
+    --secondary-foreground: 222.2 84% 4.9%; /* Dark text */
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 170 76% 85%; /* Lighter teal for accent */
+    --accent-foreground: 222.2 84% 4.9%; /* Dark text */
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 170 76% 80%; /* Lighter teal for borders */
+    --input: 170 76% 80%; /* Lighter teal for input borders */
+    --ring: 170 76% 40%; /* Primary teal */
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 170 76% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 170 76% 85%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 170 76% 80%;
+    --sidebar-ring: 170 76% 40%;
+
+    /* New: Logo Colors */
+    --logo-primary: 11 80% 48%; /* HSL for #d93d1a */
+    --logo-secondary: 0 0% 0%; /* Black */
+
+    /* New: Banner Button Colors */
+    --banner-button-blue-bg: 210 40% 96.1%; /* Light blue-gray for button background */
+    --banner-button-blue-icon-bg: 210 40% 85%; /* Slightly darker blue-gray for icon circle */
+    --banner-button-blue-hover-bg: 210 40% 90%; /* Darker blue-gray for hover */
+    --banner-button-green-bg: 120 60% 90%; /* Light green for button background */
+    --banner-button-green-icon-bg: 120 60% 80%; /* Slightly darker green for icon circle */
+    --banner-button-green-hover-bg: 120 60% 80%; /* Darker green for hover */
+    --banner-button-text: 222.2 84% 4.9%; /* Dark text for buttons */
+
+    /* New: Custom brand green color */
+    --brand-green: 156 74% 31%; /* HSL for #138A4C */
+
+    /* New: Brighter Primary Button Colors */
+    --primary-button-bright: 170 76% 55%; /* Brighter teal for button */
+    --primary-button-bright-hover: 170 76% 45%; /* Slightly darker for hover */
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 170 76% 50%; /* Teal from logo */
+    --primary-foreground: 222.2 47.4% 11.2%; /* Dark text for contrast */
+
+    --secondary: 330 100% 65%; /* Pink from logo */
+    --secondary-foreground: 210 40% 98%; /* Light text */
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 170 76% 20%; /* Darker teal for accent */
+    --accent-foreground: 210 40% 98%; /* Light text */
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 170 76% 25%; /* Darker teal for borders */
+    --input: 170 76% 25%; /* Darker teal for input borders */
+    --ring: 170 76% 50%; /* Primary teal */
+    
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 170 76% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 170 76% 20%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 170 76% 25%;
+    --sidebar-ring: 170 76% 50%;
+
+    /* New: Logo Colors for Dark Mode */
+    --logo-primary: 11 80% 58%; /* Slightly brighter for dark mode */
+    --logo-secondary: 0 0% 100%; /* White */
+
+    /* New: Banner Button Colors for Dark Mode */
+    --banner-button-blue-bg: 217.2 32.6% 17.5%; /* Darker blue-gray for button background */
+    --banner-button-blue-icon-bg: 217.2 32.6% 25%; /* Slightly lighter blue-gray for icon circle */
+    --banner-button-blue-hover-bg: 217.2 32.6% 25%; /* Darker blue-gray for hover */
+    --banner-button-green-bg: 120 60% 15%; /* Darker green for button background */
+    --banner-button-green-icon-bg: 120 60% 25%; /* Slightly lighter green for icon circle */
+    --banner-button-green-hover-bg: 120 60% 25%; /* Darker green for hover */
+    --banner-button-text: 210 40% 98%; /* Light text for buttons */
+
+    /* New: Custom brand green color for Dark Mode */
+    --brand-green: 156 74% 41%; /* Slightly brighter for dark mode */
+
+    /* New: Brighter Primary Button Colors for Dark Mode */
+    --primary-button-bright: 170 76% 65%; /* Brighter teal for button */
+    --primary-button-bright-hover: 170 76% 55%; /* Slightly darker for hover */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
